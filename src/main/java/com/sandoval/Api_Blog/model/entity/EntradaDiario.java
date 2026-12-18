@@ -1,5 +1,4 @@
 package com.sandoval.Api_Blog.model.entity;
-
 import jakarta.persistence.*;
 import lombok.*;
 import org.hibernate.annotations.CreationTimestamp;
@@ -9,10 +8,13 @@ import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "entradas_diario")
-@Getter @Setter
-@NoArgsConstructor @AllArgsConstructor
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
 @Builder
 public class EntradaDiario {
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -24,7 +26,7 @@ public class EntradaDiario {
     private String contenido;
 
     @Column(length = 50)
-    private String estadoAnimo; // Ej: "Feliz", "Reflexivo", "Cansado"
+    private String estadoAnimo;
 
     private boolean favorita = false;
 
